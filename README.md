@@ -8,3 +8,8 @@ Hands-on ｜ Full-Stack Developer & UI/UX | Client Consultation to System Archit
   <img src="https://raw.githubusercontent.com/nicolepanggg/nicolepanggg/main/profile-summary-card-output/default/3-stats.svg" />
   <img src="https://raw.githubusercontent.com/nicolepanggg/nicolepanggg/main/profile-summary-card-output/default/4-productive-time.svg" />
 </p>
+
+
+<p>
+<figure><embed src="https://wakatime.com/share/@f1d3cef4-5463-488e-951f-313c163beef1/fe10a593-edde-43b5-a258-094488c8c71c.svg"></embed></figure>
+</p>
