@@ -1,4 +1,4 @@
-# Hands-on ｜ Full-Stack Developer & UI/UX | Client Consultation to System Architecture | React, TypeScript, Node.js | End-to-End Product Builder 👋
+# HI This is Nicole 👋
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nicolepanggg/nicolepanggg/main/profile-summary-card-output/default/0-profile-details.svg" />
