@@ -1,6 +1,6 @@
 # Hi, this is Nicole 👋
 Hands-on ｜ Full-Stack Developer & UI/UX | Client Consultation to System Architecture | End-to-End Product Builder
-
+<hr/>
 <p align="center">
   <img src="https://raw.githubusercontent.com/nicolepanggg/nicolepanggg/main/profile-summary-card-output/default/0-profile-details.svg" />
   <img src="https://raw.githubusercontent.com/nicolepanggg/nicolepanggg/main/profile-summary-card-output/default/1-repos-per-language.svg" />
