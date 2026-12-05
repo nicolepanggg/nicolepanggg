@@ -10,6 +10,6 @@ Hands-on ｜ Full-Stack Developer & UI/UX | Client Consultation to System Archit
 </p>
 
 
-<p>
-<figure><embed src="https://wakatime.com/share/@f1d3cef4-5463-488e-951f-313c163beef1/fe10a593-edde-43b5-a258-094488c8c71c.svg"></embed></figure>
+<p align="center">
+  <img src="https://wakatime.com/share/@f1d3cef4-5463-488e-951f-313c163beef1/fe10a593-edde-43b5-a258-094488c8c71c.svg" />
 </p>
